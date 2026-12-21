@@ -1,41 +1,907 @@
-/* There's some sample CSS here which you can use or nuke as you like */
-
-html {
-  /* Make #id links scroll smoothly */
-  scroll-behavior: smooth;
+.section {
+  padding: 115px 9%;
 }
 
-body {
-  /* Change to something you like, but please do customize the font! */
-  font-family: Roboto, "Helvetica Neue", sans-serif;
-  line-height: 1.4;
-  /* reset default margins */
-  padding: 0;
-  margin: 0;
-  box-sizing: border-box;
-  /* Customize colors! */
-  background: #f0f0f0;
-  color: #333;
+.section-kicker {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding-bottom: 17px;
+  border-bottom: 1px solid var(--line);
+  color: #818891;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 2px;
 }
-h2 {
-  color: #0033a0;
-  text-decoration: underline;
-  text-decoration-color: #c6093b;
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10%;
+  padding-top: 75px;
+}
+
+.section h2,
+.featured-section h2,
+.cta-section h2 {
+  font-size: clamp(65px, 8vw, 108px);
+}
+
+.about-copy {
+  max-width: 510px;
+  padding-top: 5px;
+}
+
+.about-lead {
+  color: white !important;
+  font-size: 23px !important;
+  font-weight: 800;
+}
+
+.about-copy p {
+  color: #9ba2ab;
+  line-height: 1.9;
+  font-size: 13px;
+}
+
+.about-stats {
+  display: flex;
+  gap: 30px;
+  margin-top: 42px;
+  border-top: 1px solid var(--line);
+  padding-top: 22px;
+}
+
+.about-stats div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.about-stats strong {
+  font: 800 28px "Barlow Condensed";
+  color: var(--orange);
+}
+
+.about-stats span {
+  color: #8e959e;
+  font-size: 8px;
+  letter-spacing: 1px;
+}
+
+.projects-section {
+  background: #0d1116;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 30px;
+  padding: 55px 0 45px;
+}
+
+.section-heading .eyebrow {
+  margin-bottom: 17px;
+}
+
+.section-intro {
+  color: #939aa3;
+  max-width: 280px;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.filter-row {
+  display: flex;
+  gap: 9px;
+  flex-wrap: wrap;
+  margin-bottom: 27px;
+}
+
+.filter-button {
+  padding: 11px 15px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: #9ba2ab;
+  font-size: 9px;
+  letter-spacing: 1px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.filter-button:hover,
+.filter-button.active {
+  color: #111;
+  background: var(--orange);
+  border-color: var(--orange);
+}
+
+.filter-button span {
+  margin-left: 7px;
+  opacity: .7;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.project-card {
+  min-width: 0;
+  background: #141920;
+  border: 1px solid rgba(255, 255, 255, .08);
+  transition: transform .3s, border-color .3s, opacity .25s;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(255, 107, 44, .55);
+}
+
+.project-card.is-hidden {
+  display: none;
+}
+
+.project-visual {
+  height: 240px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.visual-number {
+  position: absolute;
+  top: 17px;
+  left: 18px;
+  font: 800 12px "Barlow Condensed";
+  opacity: .65;
+}
+
+.visual-caption {
+  position: absolute;
+  bottom: 14px;
+  left: 17px;
+  font-size: 8px;
+  letter-spacing: 2px;
+  opacity: .65;
+}
+
+.visual-symbol {
+  position: absolute;
+  top: 12px;
+  right: 18px;
+  font-size: 25px;
+}
+
+.visual-adventure {
+  background: radial-gradient(circle at 70% 35%, #3a4e55, #101a22 68%);
+}
+
+.visual-adventure .visual-word {
+  font: 900 56px/.78 "Barlow Condensed";
+  transform: rotate(-8deg);
+}
+
+.visual-recipe {
+  background: linear-gradient(135deg, #c86b39, #e8b56c);
+  color: #21160e;
+}
+
+.recipe-circle {
+  position: absolute;
+  right: 12%;
+  top: 16%;
+  width: 105px;
+  height: 105px;
+  border: 1px solid rgba(30, 20, 10, .6);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  font: 800 15px "Barlow Condensed";
+  transform: rotate(12deg);
+}
+
+.visual-recipe .visual-word {
+  font: 900 56px/.75 "Barlow Condensed";
+  margin-left: -50px;
+}
+
+.visual-card {
+  background: #e5dfd2;
+  color: #161616;
+  justify-content: flex-start;
+  padding: 30px;
+}
+
+.project-card-label {
+  position: absolute;
+  top: 25px;
+  left: 28px;
+  font-size: 9px;
+  letter-spacing: 3px;
+}
+
+.card-monogram {
+  font: 900 115px "Barlow Condensed";
+  margin-top: 15px;
+}
+
+.card-footer {
+  position: absolute;
+  right: 24px;
+  bottom: 28px;
+  text-align: right;
+  font: 800 13px/1.1 "Barlow Condensed";
+}
+
+.visual-imitation {
+  background: linear-gradient(130deg, #bdc1bd, #5c6a68);
+  color: #111;
+}
+
+.imitation-copy {
+  font: 900 66px/.78 "Barlow Condensed";
+  transform: rotate(-7deg);
+}
+
+.imitation-copy i {
+  color: #e64b2e;
+  font-style: normal;
+}
+
+.visual-responsive {
+  background: linear-gradient(135deg, #162a3a, #305a70);
+}
+
+.responsive-word {
+  position: relative;
+  z-index: 2;
+  font: 900 47px/.78 "Barlow Condensed";
+  margin-left: -45px;
+}
+
+.device {
+  position: absolute;
+  border: 4px solid #c5d5d8;
+  background: linear-gradient(140deg, #f4aa60, #f16a4b);
+  border-radius: 8px;
+  box-shadow: 0 10px 30px #08131b;
+}
+
+.device-desktop {
+  width: 145px;
+  height: 90px;
+  right: 9%;
+  top: 23%;
+  transform: rotate(8deg);
+}
+
+.device-mobile {
+  width: 42px;
+  height: 77px;
+  right: 21%;
+  bottom: 18%;
+  transform: rotate(-8deg);
+}
+
+.visual-zen {
+  background: linear-gradient(180deg, #f4a56e, #e85b79 55%, #342a5a);
+}
+
+.project-number-large {
+  position: absolute;
+  top: 5px;
+  right: 17px;
+  font: 900 75px "Barlow Condensed";
+  opacity: .15;
+}
+
+.zen-sun {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: linear-gradient(#ffe6a1, #f87970);
+  position: absolute;
+  top: 22px;
+}
+
+.zen-palms {
+  position: absolute;
+  top: 40px;
+  font-size: 62px;
+  color: #183d45;
+  transform: rotate(20deg);
+}
+
+.zen-word {
+  z-index: 2;
+  font: 900 62px/.75 "Barlow Condensed";
+  text-shadow: 3px 3px 0 rgba(30, 20, 50, .3);
+}
+
+.zen-word span {
+  color: #00e2d1;
+}
+
+.project-info {
+  padding: 22px 20px 17px;
+}
+
+.project-type {
+  color: var(--orange);
+  font-size: 8px;
+  letter-spacing: 1.6px;
+  font-weight: 800;
+}
+
+.project-info h3 {
+  margin: 12px 0 8px;
+  font: 800 24px "Barlow Condensed";
+}
+
+.project-info p {
+  min-height: 62px;
+  color: #939ba5;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.project-bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: center;
+  border-top: 1px solid var(--line);
+  padding-top: 15px;
+  margin-top: 17px;
+}
+
+.project-bottom span {
+  font-size: 7px;
+  color: #828a94;
+  letter-spacing: 1px;
+}
+
+.project-bottom a,
+.text-link {
+  font-size: 8px;
+  letter-spacing: 1px;
+  font-weight: 900;
+  color: var(--orange);
+}
+
+.project-bottom a:hover,
+.text-link:hover {
+  color: white;
+}
+
+.featured-section {
+  padding: 110px 9%;
+  background: #080a0d;
+}
+
+.featured-section>.featured-inner>.eyebrow {
+  margin-top: 65px;
+}
+
+.featured-section h2 {
+  margin-bottom: 50px;
+}
+
+.featured-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+
+.featured-card {
+  background: #12171e;
+  border: 1px solid var(--line);
+}
+
+.featured-index {
+  padding: 18px 20px;
+  color: #8b929c;
+  font-size: 8px;
+  letter-spacing: 1.7px;
+}
+
+.featured-art {
+  height: 270px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  padding: 35px;
+}
+
+.featured-art>span {
+  position: absolute;
+  right: 20px;
+  top: -30px;
+  font: 900 180px "Barlow Condensed";
+  opacity: .1;
+}
+
+.featured-art>div {
+  font: 900 56px/.8 "Barlow Condensed";
+  z-index: 2;
+}
+
+.featured-art i {
+  font-style: normal;
+  color: var(--orange);
+}
+
+.featured-art-one {
+  background: radial-gradient(circle at 80% 20%, #345a64, #15232a);
+}
+
+.featured-art-two {
+  background: linear-gradient(130deg, #39284c, #d44c65 60%, #f5a45f);
+}
+
+.featured-details {
+  padding: 26px;
+}
+
+.featured-details h3 {
+  font: 800 27px "Barlow Condensed";
+  margin: 0 0 15px;
+}
+
+.featured-details p {
+  color: #9aa1aa;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.featured-details strong {
+  color: white;
+}
+
+.featured-details .text-link {
+  display: inline-block;
+  margin-top: 12px;
+}
+
+.cta-section {
+  min-height: 520px;
+  padding: 100px 8%;
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: radial-gradient(ellipse at 50% 110%, rgba(255, 100, 35, .2), transparent 60%), #10151b;
+}
+
+.cta-court {
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  border: 1px solid rgba(255, 255, 255, .08);
+  border-radius: 50%;
+  top: 45%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.cta-court::before {
+  content: "";
+  position: absolute;
+  inset: 70px;
+  border: 1px solid rgba(255, 255, 255, .08);
+  border-radius: 50%;
+}
+
+.cta-section>*:not(.cta-court) {
+  position: relative;
+  z-index: 2;
+}
+
+.cta-section .eyebrow {
+  color: var(--orange);
+}
+
+.cta-section h2 {
+  margin-bottom: 25px;
+}
+
+.cta-section>p:not(.eyebrow) {
+  color: #a1a7af;
+  font-size: 12px;
+  max-width: 430px;
+  line-height: 1.8;
+  margin-bottom: 28px;
+}
+
+.site-footer {
+  min-height: 95px;
+  padding: 20px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-top: 1px solid var(--line);
+}
+
+.site-footer p,
+.site-footer>div {
+  color: #858d96;
+  font-size: 8px;
+  letter-spacing: 1.4px;
+}
+
+.site-footer>div {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.site-footer a:hover {
+  color: var(--orange);
+}
+
+.secret-hint {
+  color: var(--orange);
+  background: none;
+  border: 0;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.back-to-top {
+  position: fixed;
+  z-index: 15;
+  right: 22px;
+  bottom: 22px;
+  width: 42px;
+  height: 42px;
+  border: 1px solid var(--line);
+  background: #171d24;
+  color: var(--orange);
+  font-size: 20px;
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transition: .25s;
+}
+
+.back-to-top.visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: opacity .7s, transform .7s;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.game-overlay {
+  position: fixed;
+  z-index: 100;
+  inset: 0;
+  display: none;
+  overflow-y: auto;
+  align-items: center;
+  justify-content: center;
+  padding: 25px;
+  background: rgba(3, 5, 8, .94);
+  backdrop-filter: blur(16px);
+}
+
+.game-overlay.open {
+  display: flex;
+  animation: overlayIn .3s ease both;
+}
+
+.game-shell {
+  position: relative;
+  width: min(100%, 1000px);
+  padding: 30px;
+  background: #10161d;
+  border: 1px solid rgba(255, 255, 255, .13);
+  box-shadow: 0 35px 100px #000;
+}
+
+.game-close {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  width: 38px;
+  height: 38px;
+  border: 1px solid var(--line);
+  color: white;
+  background: transparent;
+  cursor: pointer;
+}
+
+.game-heading {
+  text-align: center;
+}
+
+.game-heading .eyebrow {
   margin-bottom: 8px;
 }
-p {
-  margin-top: 0;
+
+.game-heading h2 {
+  font: 900 clamp(40px, 7vw, 70px)/.9 "Barlow Condensed";
+  margin: 0;
 }
 
-main {
-  /* Make sure our content can scroll the hero away */
-  min-height: 100dvh;
-  max-width: 35em; /* choose a width for text */
-  line-height: 1.8; /* choose a line spacing */
-  font-size: 18px; /* choose a font size */
-  margin: 0 auto; /* center the content */
+.game-heading h2 span {
+  color: var(--orange);
 }
 
-main { padding: 1rem; overflow-wrap: anywhere; }
-a:focus-visible { outline: 3px solid #b54708; outline-offset: 4px; }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .hero { transition: none; } }
+.game-heading>p:last-child {
+  color: #9aa1aa;
+  font-size: 11px;
+}
+
+.game-scoreboard {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin: 22px 0 12px;
+}
+
+.game-scoreboard div {
+  padding: 12px;
+  background: #1a222c;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, .06);
+}
+
+.game-scoreboard span {
+  display: block;
+  color: #8c96a1;
+  font-size: 8px;
+  letter-spacing: 1.5px;
+}
+
+.game-scoreboard strong {
+  display: block;
+  font: 800 29px "Barlow Condensed";
+  color: white;
+  margin-top: 3px;
+}
+
+.game-scoreboard div:first-child strong {
+  color: var(--orange);
+}
+
+.game-canvas-wrap {
+  position: relative;
+  width: 100%;
+  background: #18232c;
+  overflow: hidden;
+}
+
+#basketballGame {
+  display: block;
+  width: 100%;
+  height: auto;
+  touch-action: none;
+  cursor: crosshair;
+}
+
+.game-start-screen {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+  background: rgba(7, 11, 16, .82);
+  backdrop-filter: blur(5px);
+}
+
+.game-start-screen.hidden {
+  display: none;
+}
+
+.start-ball {
+  font-size: 43px;
+  animation: ballFloat 2s ease-in-out infinite;
+}
+
+.game-start-screen .eyebrow {
+  color: var(--orange);
+  margin: 12px 0;
+}
+
+.game-start-screen h3 {
+  font: 900 clamp(40px, 7vw, 65px)/.8 "Barlow Condensed";
+  margin: 0 0 13px;
+}
+
+.game-start-screen>p:not(.eyebrow) {
+  max-width: 330px;
+  color: #aab0b7;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.game-start-screen .button {
+  margin-top: 12px;
+}
+
+.game-message {
+  position: absolute;
+  top: 14%;
+  left: 0;
+  right: 0;
+  text-align: center;
+  pointer-events: none;
+  font: 900 clamp(28px, 5vw, 52px) "Barlow Condensed";
+  color: white;
+  text-shadow: 0 3px 20px #000;
+}
+
+.game-message.pop {
+  animation: messagePop .85s ease both;
+}
+
+.game-controls,
+.game-bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  color: #929ba5;
+  font-size: 8px;
+  letter-spacing: 1px;
+}
+
+.game-controls {
+  padding: 15px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+kbd {
+  padding: 5px 7px;
+  background: #27313c;
+  color: white;
+  font: 800 8px "DM Sans";
+}
+
+.game-bottom {
+  padding-top: 14px;
+  color: #6f7882;
+}
+
+@keyframes overlayIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes messagePop {
+  0% {
+    opacity: 0;
+    transform: scale(.7);
+  }
+
+  20% {
+    opacity: 1;
+    transform: scale(1.12);
+  }
+
+  75% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+    transform: scale(1);
+  }
+}
+
+@media (max-width: 950px) {
+  .project-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-grid {
+    gap: 6%;
+  }
+}
+
+@media (max-width: 650px) {
+
+  .section,
+  .featured-section {
+    padding: 80px 7%;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding-top: 45px;
+  }
+
+  .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 40px 0 30px;
+  }
+
+  .project-grid,
+  .featured-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-visual {
+    height: 230px;
+  }
+
+  .featured-section>.featured-inner>.eyebrow {
+    margin-top: 45px;
+  }
+
+  .featured-art {
+    height: 220px;
+  }
+
+  .featured-art>div {
+    font-size: 48px;
+  }
+
+  .site-footer {
+    flex-wrap: wrap;
+    padding: 25px 7%;
+  }
+
+  .site-footer p {
+    order: 3;
+    width: 100%;
+  }
+
+  .game-overlay {
+    padding: 10px;
+  }
+
+  .game-shell {
+    padding: 18px 12px;
+  }
+
+  .game-scoreboard div {
+    padding: 9px 4px;
+  }
+
+  .game-scoreboard strong {
+    font-size: 23px;
+  }
+
+  .game-controls {
+    justify-content: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

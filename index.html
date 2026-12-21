@@ -4,237 +4,442 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#071b18">
-  <title>FULL COURT | Christmas Edition</title>
+  <meta name="theme-color" content="#081c19">
+  <meta name="description" content="A creative student portfolio showcasing web design and development projects.">
+  <title>Jakoby | Creative Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap"
+    rel="stylesheet">
+
   <link rel="stylesheet" href="style/hero.css">
   <link rel="stylesheet" href="style/main.css">
   <script src="scripts/main.js" defer></script>
 </head>
 
 <body>
+  <div class="scroll-progress" id="scrollProgress"></div>
   <div class="snow-layer" aria-hidden="true"></div>
 
   <header class="site-header">
-    <a class="brand" href="#home">FULL<span>COURT</span><i>❄</i></a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
-    <nav class="main-nav" aria-label="Main navigation">
+    <a class="brand" href="#home" aria-label="Jakoby Portfolio home">
+      JAKOBY<span class="brand-dot">.</span>
+      <button class="secret-snowflake" id="secretUnlock" type="button"
+        aria-label="A hidden Christmas surprise">❄</button>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
       <a href="#home">Home</a>
       <a href="#about">About</a>
       <a href="#projects">Projects</a>
-      <a href="#game">Santa Run</a>
+      <a href="#featured">Highlights</a>
       <a href="citations.html">Credits</a>
     </nav>
+
+    <a class="header-cta" href="#projects">Explore my work <span>↗</span></a>
   </header>
 
   <main>
+    <!-- HERO -->
     <section class="hero" id="home">
-      <div class="aurora aurora-one"></div>
-      <div class="aurora aurora-two"></div>
-      <div class="moon"></div>
-      <div class="hero-snowman" aria-hidden="true">⛄</div>
-      <div class="hero-tree tree-left" aria-hidden="true">🎄</div>
-      <div class="hero-tree tree-right" aria-hidden="true">🎄</div>
+      <div class="hero-glow hero-glow-one"></div>
+      <div class="hero-glow hero-glow-two"></div>
+      <div class="hero-grid"></div>
+
+      <div class="hanging-lights" aria-hidden="true">
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span>
+      </div>
 
       <div class="hero-content">
-        <p class="eyebrow"><span class="eyebrow-dot"></span> THE CHRISTMAS EDITION · 2026</p>
-        <h1>WELCOME TO<br><span>WINTER WONDERLAND</span></h1>
-        <p class="hero-description">
-          A collection of my work, creativity, and projects.
-          Grab some hot chocolate and explore.
+        <p class="eyebrow hero-eyebrow">
+          <span class="status-light"></span>
+          STUDENT • DESIGNER • CREATOR
         </p>
+
+        <h1>
+          CREATIVITY<br>
+          <span>IN MOTION.</span>
+        </h1>
+
+        <p class="hero-description">
+          Welcome to my portfolio. A collection of projects,
+          experiments, and ideas brought to life through design and code.
+        </p>
+
         <div class="hero-actions">
-          <a class="primary-button" href="#projects">Explore my work <span>↓</span></a>
-          <a class="secondary-button" href="#game">Play Santa Run 🎅</a>
+          <a class="button button-primary" href="#projects">
+            EXPLORE PROJECTS <span>↓</span>
+          </a>
+          <a class="button button-outline" href="#about">
+            GET TO KNOW ME
+          </a>
         </div>
+
         <div class="hero-stats">
           <div><strong>06</strong><span>PROJECTS</span></div>
-          <div><strong>01</strong><span>CHRISTMAS GAME</span></div>
+          <div><strong>01</strong><span>PORTFOLIO</span></div>
           <div><strong>∞</strong><span>IDEAS</span></div>
         </div>
       </div>
 
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="hero-tree">🎄</div>
+        <div class="hero-star star-one">✦</div>
+        <div class="hero-star star-two">✧</div>
+        <div class="hero-star star-three">✦</div>
+        <div class="floating-gift gift-one">🎁</div>
+        <div class="floating-gift gift-two">❄️</div>
+        <div class="floating-gift gift-three">⭐</div>
+      </div>
+
       <div class="hero-bottom">
         <span>SCROLL TO EXPLORE</span>
-        <div class="scroll-indicator"><span></span></div>
-        <span>❄ MADE WITH HOLIDAY SPIRIT ❄</span>
+        <div class="scroll-line"><span></span></div>
+        <span>01 / 04</span>
       </div>
     </section>
 
-    <section class="holiday-banner">
-      <div class="light-string" aria-hidden="true">
-        <span>●</span><span>●</span><span>●</span><span>●</span><span>●</span>
-        <span>●</span><span>●</span><span>●</span><span>●</span><span>●</span>
-      </div>
-      <p>❄ GOOD VIBES · GREAT IDEAS · MERRY CHRISTMAS ❄</p>
-    </section>
-
-    <section class="about section-pad" id="about">
-      <div class="section-heading reveal">
-        <p class="section-kicker">A LITTLE ABOUT ME</p>
-        <h2>THE PERSON <span>BEHIND THE WORK</span></h2>
-        <p>More than just a portfolio. Here's a little about the person creating it.</p>
-      </div>
-      <div class="about-grid">
-        <div class="about-art reveal">
-          <div class="about-glow"></div>
-          <div class="about-emoji">🎅</div>
-          <div class="about-snowflake snowflake-a">❄</div>
-          <div class="about-snowflake snowflake-b">✦</div>
-          <div class="about-stamp">HOLIDAY<br>MODE ON</div>
+    <!-- ABOUT -->
+    <section class="section about-section" id="about">
+      <div class="section-shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow">A LITTLE ABOUT ME</p>
+          <h2>THE PERSON<br>BEHIND THE <span>PROJECTS.</span></h2>
         </div>
-        <div class="about-copy reveal">
-          <p class="mini-label">HEY, I'M JAKOBY</p>
-          <h3>Creating things, learning things, and making ideas happen.</h3>
-          <p>
-            I'm a student who enjoys creating websites, experimenting with
-            design, and learning how technology works. This portfolio brings
-            together projects I've worked on and skills I've developed.
+
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p class="large-copy">
+              I'm Jakoby, a student who enjoys creating things,
+              learning new skills, and turning ideas into projects.
+            </p>
+            <p>
+              This portfolio brings together work I've completed throughout
+              the year. Each project gave me a chance to experiment,
+              solve problems, and improve as a designer and developer.
+            </p>
+            <p>
+              I believe the best way to learn is to build something,
+              test it, make mistakes, and keep improving.
+            </p>
+            <a class="text-link" href="#projects">SEE WHAT I'VE CREATED <span>↗</span></a>
+          </div>
+
+          <div class="about-visual reveal">
+            <div class="about-card">
+              <div class="about-card-top">
+                <span>CREATIVE MINDSET</span>
+                <span class="about-sparkle">✦</span>
+              </div>
+              <div class="about-emoji">🎄</div>
+              <h3>ALWAYS<br>BUILDING.</h3>
+              <p>Learning something new with every project.</p>
+              <div class="about-card-bottom">
+                <span>DESIGN</span><span>CODE</span><span>CREATE</span>
+              </div>
+            </div>
+            <div class="about-decoration decoration-one">✳</div>
+            <div class="about-decoration decoration-two">✦</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section projects-section" id="projects">
+      <div class="section-shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow">THE PORTFOLIO</p>
+          <h2>MY LATEST <span>WORK.</span></h2>
+          <p class="section-intro">
+            Six projects that show what I've learned and what I can create.
           </p>
-          <p>
-            Each project has taught me something new, from building layouts
-            and writing code to solving problems and improving my designs.
+        </div>
+
+        <div class="project-toolbar reveal">
+          <span>SELECTED PROJECTS / 2026</span>
+          <span class="project-count">06 TOTAL</span>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card reveal">
+            <div class="project-image project-image-one">
+              <span class="project-number">01</span>
+              <span class="project-symbol">🧭</span>
+              <span class="project-category">INTERACTIVE STORY</span>
+            </div>
+            <div class="project-info">
+              <p class="project-type">TEAM PROJECT</p>
+              <h3>Choose Your Own Adventure</h3>
+              <p>
+                An interactive story where the reader makes choices
+                that change what happens next.
+              </p>
+              <div class="project-learnings">
+                <span>Teamwork</span><span>JavaScript</span><span>Storytelling</span>
+              </div>
+              <a href="#" class="project-link">VIEW PROJECT <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-image project-image-two">
+              <span class="project-number">02</span>
+              <span class="project-symbol">🍓</span>
+              <span class="project-category">FOOD & DESIGN</span>
+            </div>
+            <div class="project-info">
+              <p class="project-type">WEB DESIGN</p>
+              <h3>Recipe Website</h3>
+              <p>
+                A recipe page designed to present ingredients and
+                instructions in a clear, organized layout.
+              </p>
+              <div class="project-learnings">
+                <span>HTML</span><span>CSS</span><span>Layout</span>
+              </div>
+              <a href="#" class="project-link">VIEW PROJECT <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-image project-image-three">
+              <span class="project-number">03</span>
+              <span class="project-symbol">✉️</span>
+              <span class="project-category">BRAND DESIGN</span>
+            </div>
+            <div class="project-info">
+              <p class="project-type">VISUAL DESIGN</p>
+              <h3>Business Card</h3>
+              <p>
+                A business card concept focused on visual hierarchy,
+                color, and a recognizable identity.
+              </p>
+              <div class="project-learnings">
+                <span>Typography</span><span>Color</span><span>Design</span>
+              </div>
+              <a href="#" class="project-link">VIEW PROJECT <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-image project-image-four">
+              <span class="project-number">04</span>
+              <span class="project-symbol">📰</span>
+              <span class="project-category">LAYOUT RECREATION</span>
+            </div>
+            <div class="project-info">
+              <p class="project-type">IMITATION PROJECT</p>
+              <h3>Imitation Design</h3>
+              <p>
+                A recreation of an existing design using HTML and CSS
+                to match its layout and appearance.
+              </p>
+              <div class="project-learnings">
+                <span>CSS</span><span>Spacing</span><span>Accuracy</span>
+              </div>
+              <a href="#" class="project-link">VIEW PROJECT <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-image project-image-five">
+              <span class="project-number">05</span>
+              <span class="project-symbol">📱</span>
+              <span class="project-category">RESPONSIVE DESIGN</span>
+            </div>
+            <div class="project-info">
+              <p class="project-type">RESPONSIVE PROJECT</p>
+              <h3>Responsive Imitation</h3>
+              <p>
+                A mobile-friendly version of the imitation project
+                that adapts to different screen sizes.
+              </p>
+              <div class="project-learnings">
+                <span>Media Queries</span><span>Flexbox</span><span>Responsive</span>
+              </div>
+              <a href="#" class="project-link">VIEW PROJECT <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-image project-image-six">
+              <span class="project-number">06</span>
+              <span class="project-symbol">🌴</span>
+              <span class="project-category">CSS EXPERIMENT</span>
+            </div>
+            <div class="project-info">
+              <p class="project-type">CSS ZEN GARDEN</p>
+              <h3>Miami After Dark</h3>
+              <p>
+                A neon-inspired visual redesign using CSS to create
+                a Miami and Vice City atmosphere.
+              </p>
+              <div class="project-learnings">
+                <span>CSS</span><span>Animation</span><span>Creativity</span>
+              </div>
+              <a href="#" class="project-link">VIEW PROJECT <span>↗</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PROJECTS -->
+    <section class="section featured-section" id="featured">
+      <div class="section-shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow">A CLOSER LOOK</p>
+          <h2>THE DETAILS <span>MATTER.</span></h2>
+          <p class="section-intro">
+            A little more about the work, the choices, and what I learned.
           </p>
-          <div class="skill-tags">
-            <span>HTML</span><span>CSS</span><span>JAVASCRIPT</span>
-            <span>CREATIVITY</span><span>PROBLEM SOLVING</span>
-          </div>
         </div>
-      </div>
-    </section>
 
-    <section class="projects section-pad" id="projects">
-      <div class="section-heading reveal">
-        <p class="section-kicker">THE CHRISTMAS COLLECTION</p>
-        <h2>MY <span>PROJECTS</span></h2>
-        <p>Six projects showing what I've learned and what I can create.</p>
-      </div>
-
-      <div class="project-grid">
-        <article class="project-card reveal">
-          <div class="project-art art-red"><span>🧭</span><small>01 / ADVENTURE</small></div>
-          <div class="project-info">
-            <p class="project-type">TEAM PROJECT</p>
-            <h3>Choose Your Own Adventure</h3>
-            <p>An interactive story where choices lead to different outcomes.</p>
-            <p class="learned">LEARNED: TEAMWORK & INTERACTIVITY</p>
-            <a href="#" class="project-link">View project ↗</a>
+        <article class="featured-card reveal">
+          <div class="featured-visual featured-visual-one">
+            <span class="featured-big-number">01</span>
+            <div class="featured-art">✦</div>
+            <span class="featured-stamp">CREATIVE<br>PROCESS</span>
+          </div>
+          <div class="featured-copy">
+            <p class="eyebrow">FEATURED PROJECT 01</p>
+            <h3>CSS ZEN GARDEN</h3>
+            <p>
+              For this project, I used CSS to completely change the
+              appearance of a webpage without changing its HTML.
+              I chose a Miami-inspired style with bright colors,
+              glowing text, and a night-time atmosphere.
+            </p>
+            <div class="learning-list">
+              <span>01</span>
+              <p>Learned how CSS can change the entire look of a page.</p>
+              <span>02</span>
+              <p>Practiced using colors, typography, and visual effects.</p>
+              <span>03</span>
+              <p>Worked within the limits of a CSS-only assignment.</p>
+            </div>
+            <a href="#" class="text-link">OPEN PROJECT <span>↗</span></a>
           </div>
         </article>
 
-        <article class="project-card reveal">
-          <div class="project-art art-green"><span>🍪</span><small>02 / RECIPE</small></div>
-          <div class="project-info">
-            <p class="project-type">WEB DESIGN</p>
-            <h3>Recipe Website</h3>
-            <p>A webpage designed to present a recipe in a clear, organized way.</p>
-            <p class="learned">LEARNED: STRUCTURE & STYLING</p>
-            <a href="#" class="project-link">View project ↗</a>
+        <article class="featured-card featured-reverse reveal">
+          <div class="featured-visual featured-visual-two">
+            <span class="featured-big-number">02</span>
+            <div class="featured-art">✧</div>
+            <span class="featured-stamp">BUILD<br>RESPONSIVE</span>
           </div>
-        </article>
-
-        <article class="project-card reveal">
-          <div class="project-art art-gold"><span>💳</span><small>03 / IDENTITY</small></div>
-          <div class="project-info">
-            <p class="project-type">DESIGN PROJECT</p>
-            <h3>Business Card</h3>
-            <p>A custom business card focused on layout, visual identity, and detail.</p>
-            <p class="learned">LEARNED: VISUAL DESIGN</p>
-            <a href="#" class="project-link">View project ↗</a>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <div class="project-art art-blue"><span>🖼️</span><small>04 / IMITATION</small></div>
-          <div class="project-info">
-            <p class="project-type">WEB RECREATION</p>
-            <h3>Imitation Project</h3>
-            <p>A recreation of an existing design using web development skills.</p>
-            <p class="learned">LEARNED: PRECISION & CSS</p>
-            <a href="#" class="project-link">View project ↗</a>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <div class="project-art art-purple"><span>📱</span><small>05 / RESPONSIVE</small></div>
-          <div class="project-info">
-            <p class="project-type">RESPONSIVE DESIGN</p>
-            <h3>Responsive Imitation</h3>
-            <p>A mobile-friendly version of the imitation design.</p>
-            <p class="learned">LEARNED: RESPONSIVE CSS</p>
-            <a href="#" class="project-link">View project ↗</a>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <div class="project-art art-pink"><span>🌴</span><small>06 / CSS DESIGN</small></div>
-          <div class="project-info">
-            <p class="project-type">CREATIVE CODING</p>
-            <h3>CSS Zen Garden</h3>
-            <p>A Miami-inspired visual redesign created using CSS.</p>
-            <p class="learned">LEARNED: CSS & CREATIVITY</p>
-            <a href="#" class="project-link">View project ↗</a>
+          <div class="featured-copy">
+            <p class="eyebrow">FEATURED PROJECT 02</p>
+            <h3>RESPONSIVE IMITATION</h3>
+            <p>
+              I recreated a design and then adapted it for smaller
+              screens. I focused on matching the original layout
+              while making sure the content still worked on mobile.
+            </p>
+            <div class="learning-list">
+              <span>01</span>
+              <p>Learned how to use media queries.</p>
+              <span>02</span>
+              <p>Improved my understanding of spacing and alignment.</p>
+              <span>03</span>
+              <p>Tested how a design changes at different screen sizes.</p>
+            </div>
+            <a href="#" class="text-link">OPEN PROJECT <span>↗</span></a>
           </div>
         </article>
       </div>
     </section>
 
-    <section class="game-section section-pad" id="game">
-      <div class="section-heading reveal">
-        <p class="section-kicker">A SPECIAL CHRISTMAS CHALLENGE</p>
-        <h2>🎅 SANTA <span>RUN</span></h2>
-        <p>Santa's delivery route is in danger. Help him dodge the coal!</p>
+    <!-- REFLECTION -->
+    <section class="reflection-section">
+      <div class="reflection-inner reveal">
+        <p class="eyebrow">LOOKING BACK</p>
+        <h2>EVERY PROJECT<br>IS A <span>NEW START.</span></h2>
+        <p>
+          This portfolio represents the progress I've made,
+          the skills I've practiced, and the ideas I want to keep exploring.
+        </p>
+        <a href="#home" class="button button-primary">BACK TO THE TOP ↑</a>
       </div>
-
-      <div class="game-shell reveal">
-        <div class="game-topbar">
-          <div><span class="live-dot"></span> NORTH POLE ARCADE</div>
-          <div class="game-scoreboard">
-            <span>SCORE <strong id="gameScore">00000</strong></span>
-            <span>BEST <strong id="gameBest">00000</strong></span>
-          </div>
-        </div>
-        <div class="game-canvas-wrap">
-          <canvas id="santaGame" width="900" height="330"
-            aria-label="Santa running game. Press Space or the up arrow to jump over coal."></canvas>
-          <div class="game-start-screen" id="gameStartScreen">
-            <div class="start-santa">🎅</div>
-            <h3>READY, SANTA?</h3>
-            <p>Jump over the coal. Don't let Christmas down.</p>
-            <button id="startGame" class="primary-button">START RUNNING →</button>
-          </div>
-          <div class="game-over-screen" id="gameOverScreen" hidden>
-            <div class="start-santa">🎁</div>
-            <h3>DELIVERY INTERRUPTED!</h3>
-            <p>Your score: <strong id="finalScore">0</strong></p>
-            <button id="restartGame" class="primary-button">TRY AGAIN ↻</button>
-          </div>
-        </div>
-        <div class="game-controls">
-          <p><kbd>SPACE</kbd> / <kbd>↑</kbd> / <kbd>W</kbd> TO JUMP</p>
-          <p>PHONE: TAP THE GAME TO JUMP</p>
-          <button id="jumpButton" class="jump-button">JUMP! ↑</button>
-        </div>
-      </div>
-      <p class="game-footnote reveal">A little holiday arcade game. No internet connection required.</p>
-    </section>
-
-    <section class="closing-section">
-      <div class="closing-snow">❄</div>
-      <p class="section-kicker">THAT'S A WRAP</p>
-      <h2>HAVE A <span>MERRY CHRISTMAS.</span></h2>
-      <p>Thanks for stopping by and checking out my work.</p>
-      <a href="#home" class="primary-button">BACK TO THE TOP ↑</a>
-      <div class="closing-tree">🎄</div>
+      <div class="reflection-snowflake">❄</div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <a class="brand" href="#home">FULL<span>COURT</span><i>❄</i></a>
-    <p>DESIGNED WITH HOLIDAY SPIRIT · 2026</p>
-    <a href="citations.html">Credits & citations ↗</a>
+    <a class="brand footer-brand" href="#home">JAKOBY<span class="brand-dot">.</span></a>
+    <p>DESIGNED & BUILT WITH CREATIVITY.</p>
+    <a href="citations.html">CREDITS & CITATIONS ↗</a>
+    <span>© 2026 JAKOBY PORTFOLIO</span>
   </footer>
 
-  <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">↑</button>
+
+  <!-- HIDDEN SANTA EASTER EGG -->
+  <div class="secret-game" id="secretGame" aria-hidden="true">
+    <div class="secret-game-panel">
+      <button class="secret-close" id="closeSecret" type="button" aria-label="Close game">×</button>
+
+      <div class="secret-heading">
+        <p class="eyebrow">YOU FOUND THE SECRET</p>
+        <h2>🎅 SANTA'S <span>LAST DELIVERY</span></h2>
+        <p>Survive the North Pole. Save Christmas.</p>
+      </div>
+
+      <div class="secret-stats">
+        <span>SCORE <strong id="gameScore">00000</strong></span>
+        <span>GIFTS <strong id="giftScore">0</strong></span>
+        <span>BEST <strong id="gameBest">00000</strong></span>
+        <span id="shieldStatus">SHIELD: OFF</span>
+      </div>
+
+      <div class="secret-canvas-wrap">
+        <canvas id="santaGame" width="900" height="360"
+          aria-label="Santa's game. Jump, slide, throw snowballs, and collect presents.">
+        </canvas>
+
+        <div class="secret-screen" id="gameStartScreen">
+          <div class="start-santa">🎅</div>
+          <h3>THE NORTH POLE NEEDS YOU</h3>
+          <p>Dodge coal, slide under icicles, and collect presents.</p>
+          <button id="startGame" class="button button-primary" type="button">
+            START THE MISSION →
+          </button>
+        </div>
+
+        <div class="secret-screen" id="gameOverScreen" hidden>
+          <div class="start-santa">🎁</div>
+          <h3 id="gameOverTitle">DELIVERY FAILED!</h3>
+          <p>Your score: <strong id="finalScore">0</strong></p>
+          <button id="restartGame" class="button button-primary" type="button">
+            TRY AGAIN ↻
+          </button>
+        </div>
+      </div>
+
+      <div class="game-instructions">
+        <span><kbd>SPACE / ↑</kbd> JUMP / DOUBLE JUMP</span>
+        <span><kbd>↓</kbd> SLIDE</span>
+        <span><kbd>X</kbd> THROW SNOWBALL</span>
+        <span><kbd>ESC</kbd> CLOSE</span>
+      </div>
+
+      <div class="mobile-game-controls">
+        <button id="mobileJump" type="button">JUMP ↑</button>
+        <button id="mobileSlide" type="button">SLIDE ↓</button>
+        <button id="mobileThrow" type="button">THROW ❄</button>
+      </div>
+    </div>
+  </div>
 </body>
 
 </html>
